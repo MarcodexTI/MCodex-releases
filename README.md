@@ -1,12 +1,30 @@
-# MCodex-releases
+# Descargas de MCodex
 
-Este repositorio **no contiene el código fuente** de MCodex.
+Pulse el programa que necesita y se descargará la **última versión**. Los enlaces no cambian: siempre bajan la versión más reciente.
 
-Sirve únicamente como canal público de distribución de:
+## Ordenador (Windows)
 
-- instaladores (`MCodexServidorSetup.exe`, `MCodexClienteSetup.exe`, …)
-- manifiestos JSON de actualización (`mcodex-servidor.json`, …)
+| Programa | Para qué | Descarga |
+|---|---|---|
+| **MCodex Cliente** | El programa de cada puesto de trabajo | [⬇️ MCodexClienteSetup.exe](https://github.com/MarcodexTI/MCodex-releases/releases/latest/download/MCodexClienteSetup.exe) |
+| **MCodex Servidor** | Solo en el equipo servidor de la empresa | [⬇️ MCodexServidorSetup.exe](https://github.com/MarcodexTI/MCodex-releases/releases/latest/download/MCodexServidorSetup.exe) |
 
-Los binarios y manifiestos se publican como **assets de GitHub Releases**, no como commits del árbol.
+El cliente y el servidor se actualizan solos desde el programa: estas descargas son para instalarlos por primera vez.
 
-El ERP permanece en un repositorio privado independiente.
+## Móvil (Android)
+
+| App | Para qué | Descarga |
+|---|---|---|
+| **MCodex Agentes** | Pedidos y cobros de los comerciales, también sin conexión | [⬇️ MCodexAgentes.apk](https://github.com/MarcodexTI/MCodex-releases/releases/download/agentes/MCodexAgentes.apk) |
+| **MCodex Consultas** | Consultar clientes, productos y documentos desde el móvil | [⬇️ MCodexConsultas.apk](https://github.com/MarcodexTI/MCodex-releases/releases/download/consultas/MCodexConsultas.apk) |
+| **MCodex Envío Documentos** | Fotografiar y enviar documentos al programa | [⬇️ MCodexEnvioDocumentos.apk](https://github.com/MarcodexTI/MCodex-releases/releases/download/enviodocumentos/MCodexEnvioDocumentos.apk) |
+
+**Cómo instalar una app en el móvil:** abra el enlace desde el navegador del móvil, abra el archivo descargado y, si Android lo pide, permita «Instalar apps desconocidas» para el navegador. Después la app avisa sola cuando hay una versión nueva.
+
+## Novedades y versiones anteriores
+
+Cada versión tiene sus novedades en [Releases](https://github.com/MarcodexTI/MCodex-releases/releases). Allí, el nombre indica el programa: «MCodex Cliente / Servidor», «MCodex Agentes», «MCodex Consultas» o «MCodex Envío Documentos». Las que terminan en «(última versión)» las usan las apps para actualizarse.
+
+---
+
+Este repositorio solo distribuye instaladores y manifiestos de actualización; no contiene el código fuente de MCodex.
