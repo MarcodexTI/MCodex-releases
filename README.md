@@ -6,10 +6,11 @@ Pulse el programa que necesita y se descargará la **última versión**. Los enl
 
 | Programa | Para qué | Descarga |
 |---|---|---|
+| **MCodex (todo en uno)** — recomendado | Primera instalación: deja elegir cliente, servidor o los dos | [⬇️ MCodexSetup.exe](https://github.com/MarcodexTI/MCodex-releases/releases/latest/download/MCodexSetup.exe) |
 | **MCodex Cliente** | El programa de cada puesto de trabajo | [⬇️ MCodexClienteSetup.exe](https://github.com/MarcodexTI/MCodex-releases/releases/latest/download/MCodexClienteSetup.exe) |
 | **MCodex Servidor** | Solo en el equipo servidor de la empresa | [⬇️ MCodexServidorSetup.exe](https://github.com/MarcodexTI/MCodex-releases/releases/latest/download/MCodexServidorSetup.exe) |
 
-El cliente y el servidor se actualizan solos desde el programa: estas descargas son para instalarlos por primera vez.
+El cliente y el servidor se actualizan solos desde el programa: estas descargas son para instalarlos por primera vez. Si no sabe cuál elegir, descargue el «todo en uno».
 
 ## Móvil (Android)
 
